@@ -1,0 +1,21 @@
+model,converged,AIC,BIC,train_ll,test_ll,test_ll_per_obs,test_zero_obs,test_zero_pred,n_train,n_test,LR_vs_M1,LR_p,vuong_NB2_vs_this,vuong_p,region,spec,rhs
+M1 Poisson,True,2848.7,2874.6,-1420.4,-81.5,-0.1029,0.986,0.934,4719,792,,,,,Aden-Somali,main,C(season) + log_lag + dist10
+M2 NB2,True,2470.1,2502.4,-1230.0,-74.9,-0.0946,0.986,0.949,4719,792,380.7,4.4769810933031336e-85,,,Aden-Somali,main,C(season) + log_lag + dist10
+M3 ZINB,True,2472.1,2510.8,-1230.0,-74.9,-0.0946,0.986,0.949,4719,792,,,0.01,0.9942271378440019,Aden-Somali,main,C(season) + log_lag + dist10
+M4 Hurdle NB,True,2420.3,2478.4,-1201.1,-70.8,-0.0894,0.986,0.954,4719,792,,,-3.35,0.0008201154218075576,Aden-Somali,main,C(season) + log_lag + dist10
+M5 NB2+regime,True,2111.7,2163.3,-1047.8,-59.6,-0.0753,0.986,0.993,4719,792,,,,,Aden-Somali,main,C(season) + log_lag + dist10 + C(regime)
+M1 Poisson,True,3444.4,3463.3,-1719.2,-162.7,-0.2421,0.951,0.886,4004,672,,,,,Gulf of Guinea,anch,log_lag + anchored_share
+M2 NB2,True,3241.2,3266.3,-1616.6,-154.5,-0.2299,0.951,0.904,4004,672,205.3,7.441699618693268e-47,,,Gulf of Guinea,anch,log_lag + anchored_share
+M3 ZINB,True,3243.2,3274.6,-1616.6,-154.5,-0.2299,0.951,0.904,4004,672,,,0.14,0.8866591774714576,Gulf of Guinea,anch,log_lag + anchored_share
+M4 Hurdle NB,True,3223.1,3267.1,-1604.5,-153.1,-0.2278,0.951,0.907,4004,672,,,-2.43,0.015014011383281121,Gulf of Guinea,anch,log_lag + anchored_share
+M5 NB2+regime,True,3225.7,3269.8,-1605.9,-150.4,-0.2238,0.951,0.914,4004,672,,,,,Gulf of Guinea,anch,log_lag + anchored_share + C(regime)
+M1 Poisson,True,3380.9,3399.8,-1687.5,-156.8,-0.2334,0.951,0.885,4004,672,,,,,Gulf of Guinea,dist,log_lag + dist10
+M2 NB2,True,3190.9,3216.1,-1591.5,-149.5,-0.2225,0.951,0.903,4004,672,192.0,5.874874961201898e-44,,,Gulf of Guinea,dist,log_lag + dist10
+M3 ZINB,True,3192.9,3224.4,-1591.5,-149.5,-0.2225,0.951,0.903,4004,672,,,0.02,0.9822573660067523,Gulf of Guinea,dist,log_lag + dist10
+M4 Hurdle NB,True,3174.1,3218.2,-1580.0,-147.7,-0.2197,0.951,0.906,4004,672,,,-2.27,0.02336230236369536,Gulf of Guinea,dist,log_lag + dist10
+M5 NB2+regime,True,3174.5,3218.5,-1580.2,-145.6,-0.2167,0.951,0.912,4004,672,,,,,Gulf of Guinea,dist,log_lag + dist10 + C(regime)
+M1 Poisson,True,2629.0,2664.2,-1308.5,-291.0,-0.6736,0.831,0.809,2574,432,,,,,Malacca-Singapore,main,C(season) + log_lag + dist10 + anchored_share
+M2 NB2,True,2472.9,2513.8,-1229.4,-256.8,-0.5946,0.831,0.85,2574,432,158.2,1.4086485695934905e-36,,,Malacca-Singapore,main,C(season) + log_lag + dist10 + anchored_share
+M3 ZINB,True,2474.9,2521.7,-1229.4,-256.8,-0.5946,0.831,0.85,2574,432,,,0.03,0.9789311394561403,Malacca-Singapore,main,C(season) + log_lag + dist10 + anchored_share
+M4 Hurdle NB,True,2448.9,2525.0,-1211.4,-255.6,-0.5916,0.831,0.848,2574,432,,,-3.02,0.0025286281054992263,Malacca-Singapore,main,C(season) + log_lag + dist10 + anchored_share
+M5 NB2+regime,True,2415.5,2474.0,-1197.8,-255.5,-0.5915,0.831,0.835,2574,432,,,,,Malacca-Singapore,main,C(season) + log_lag + dist10 + anchored_share + C(regime)

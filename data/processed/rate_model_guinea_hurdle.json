@@ -1,0 +1,17 @@
+{
+  "kind": "hurdle",
+  "rhs": "log_lag + dist10",
+  "levels": {},
+  "change_points": [],
+  "zero_params": {
+    "Intercept": -1.9147961009642789,
+    "log_lag": 1.5498335863126704,
+    "dist10": -0.05743747268523017
+  },
+  "count_params": {
+    "Intercept": -2.47403386068755,
+    "log_lag": 0.8971506084240112,
+    "dist10": -0.005566864249614494
+  },
+  "alpha": 6.51201619982439
+}

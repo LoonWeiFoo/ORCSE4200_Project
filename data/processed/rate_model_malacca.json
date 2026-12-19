@@ -1,0 +1,21 @@
+{
+  "kind": "nb2",
+  "rhs": "C(season) + log_lag + dist10 + anchored_share",
+  "levels": {
+    "season": [
+      "Inter-monsoon",
+      "NE monsoon",
+      "SW monsoon"
+    ]
+  },
+  "change_points": [],
+  "count_params": {
+    "Intercept": -1.12257521514677,
+    "C(season)[T.NE monsoon]": -0.31627190803311145,
+    "C(season)[T.SW monsoon]": -0.2649899439289327,
+    "log_lag": 1.4498227515165292,
+    "dist10": -0.4225827313253599,
+    "anchored_share": -0.07714559265971693
+  },
+  "alpha": 2.073937250858218
+}

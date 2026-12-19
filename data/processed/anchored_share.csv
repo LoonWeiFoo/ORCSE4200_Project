@@ -1,0 +1,233 @@
+region,zone,anchored_share,n_train
+Aden-Somali,0_0,0.0,7
+Aden-Somali,0_1,0.0,8
+Aden-Somali,0_11,0.0,1
+Aden-Somali,0_2,0.0,2
+Aden-Somali,0_3,0.0,6
+Aden-Somali,0_4,0.0,1
+Aden-Somali,0_5,0.0,1
+Aden-Somali,0_6,0.0,1
+Aden-Somali,0_7,0.4,5
+Aden-Somali,0_9,0.0,1
+Aden-Somali,10_0,0.0,10
+Aden-Somali,10_10,0.0,5
+Aden-Somali,10_11,0.0,8
+Aden-Somali,10_5,0.0,3
+Aden-Somali,10_6,0.0,8
+Aden-Somali,10_7,0.08333333333333333,12
+Aden-Somali,10_8,0.0,5
+Aden-Somali,10_9,0.0,18
+Aden-Somali,11_1,1.0,1
+Aden-Somali,11_10,0.0,4
+Aden-Somali,11_11,0.0,3
+Aden-Somali,11_12,0.0,1
+Aden-Somali,11_8,0.0,5
+Aden-Somali,11_9,0.0,1
+Aden-Somali,1_0,0.0,1
+Aden-Somali,1_1,0.0,2
+Aden-Somali,1_10,0.0,2
+Aden-Somali,1_2,0.0,2
+Aden-Somali,1_3,0.0,5
+Aden-Somali,1_4,0.0,3
+Aden-Somali,1_5,0.0,1
+Aden-Somali,1_6,0.0,2
+Aden-Somali,1_8,0.0,1
+Aden-Somali,1_9,0.0,2
+Aden-Somali,2_1,0.0,1
+Aden-Somali,2_12,0.0,3
+Aden-Somali,2_2,0.0,1
+Aden-Somali,2_3,0.0,2
+Aden-Somali,2_4,0.0,2
+Aden-Somali,2_5,0.0,5
+Aden-Somali,2_6,0.0,3
+Aden-Somali,2_7,0.0,2
+Aden-Somali,2_8,0.0,1
+Aden-Somali,3_12,0.0,1
+Aden-Somali,3_2,0.0,3
+Aden-Somali,3_3,0.0,1
+Aden-Somali,3_5,0.0,3
+Aden-Somali,3_6,0.0,5
+Aden-Somali,3_7,0.0,6
+Aden-Somali,3_8,0.0,1
+Aden-Somali,3_9,0.0,3
+Aden-Somali,4_4,0.0,4
+Aden-Somali,4_5,0.0,4
+Aden-Somali,4_6,0.0,4
+Aden-Somali,4_7,0.0,3
+Aden-Somali,4_8,0.0,2
+Aden-Somali,4_9,0.0,4
+Aden-Somali,5_10,0.0,1
+Aden-Somali,5_12,0.0,3
+Aden-Somali,5_4,0.0,8
+Aden-Somali,5_5,0.0,3
+Aden-Somali,5_6,0.0,3
+Aden-Somali,5_9,0.0,1
+Aden-Somali,6_10,0.0,1
+Aden-Somali,6_12,0.0,4
+Aden-Somali,6_4,0.0,2
+Aden-Somali,6_5,0.0,5
+Aden-Somali,6_6,0.0,1
+Aden-Somali,6_7,0.0,1
+Aden-Somali,6_8,0.0,3
+Aden-Somali,7_10,0.0,3
+Aden-Somali,7_11,0.0,2
+Aden-Somali,7_5,0.0,2
+Aden-Somali,7_8,0.0,3
+Aden-Somali,7_9,0.0,2
+Aden-Somali,8_1,0.0,39
+Aden-Somali,8_10,0.0,14
+Aden-Somali,8_11,0.0,9
+Aden-Somali,8_12,0.0,3
+Aden-Somali,8_2,0.0,20
+Aden-Somali,8_3,0.0,11
+Aden-Somali,8_4,0.09090909090909091,11
+Aden-Somali,8_5,0.0,4
+Aden-Somali,8_6,0.0,2
+Aden-Somali,8_7,0.0,3
+Aden-Somali,8_8,0.0,1
+Aden-Somali,8_9,0.0,7
+Aden-Somali,9_0,0.0,2
+Aden-Somali,9_1,0.014925373134328358,67
+Aden-Somali,9_10,0.0,2
+Aden-Somali,9_11,0.0,2
+Aden-Somali,9_12,0.0,2
+Aden-Somali,9_3,0.16666666666666666,6
+Aden-Somali,9_4,0.0,51
+Aden-Somali,9_5,0.0,17
+Aden-Somali,9_6,0.0,5
+Aden-Somali,9_7,0.0,8
+Aden-Somali,9_8,0.0,21
+Aden-Somali,9_9,0.0,11
+Gulf of Guinea,10_10,0.0,2
+Gulf of Guinea,10_11,0.125,8
+Gulf of Guinea,10_12,0.0,6
+Gulf of Guinea,10_13,0.0,6
+Gulf of Guinea,10_14,0.0,8
+Gulf of Guinea,10_15,0.0,31
+Gulf of Guinea,10_16,0.08333333333333333,60
+Gulf of Guinea,10_17,0.24324324324324326,37
+Gulf of Guinea,10_18,0.05,20
+Gulf of Guinea,10_19,1.0,5
+Gulf of Guinea,10_6,0.0,4
+Gulf of Guinea,10_8,0.9444444444444444,18
+Gulf of Guinea,11_10,0.5,4
+Gulf of Guinea,11_11,0.5714285714285714,14
+Gulf of Guinea,11_12,0.42857142857142855,14
+Gulf of Guinea,11_13,0.0,10
+Gulf of Guinea,11_14,0.2857142857142857,7
+Gulf of Guinea,11_15,0.0,4
+Gulf of Guinea,11_5,0.9375,16
+Gulf of Guinea,11_6,1.0,2
+Gulf of Guinea,12_11,1.0,25
+Gulf of Guinea,12_12,0.5833333333333334,24
+Gulf of Guinea,12_13,0.8611111111111112,72
+Gulf of Guinea,12_14,0.0,1
+Gulf of Guinea,1_20,0.0,2
+Gulf of Guinea,1_21,0.972972972972973,37
+Gulf of Guinea,5_15,0.0,1
+Gulf of Guinea,5_16,0.0,2
+Gulf of Guinea,5_17,0.0,1
+Gulf of Guinea,5_18,0.25,4
+Gulf of Guinea,6_16,0.0,1
+Gulf of Guinea,6_18,0.0,3
+Gulf of Guinea,6_19,0.5,4
+Gulf of Guinea,7_11,0.0,1
+Gulf of Guinea,7_14,0.0,3
+Gulf of Guinea,7_15,0.0,7
+Gulf of Guinea,7_16,0.0,1
+Gulf of Guinea,7_19,0.0,2
+Gulf of Guinea,8_12,0.0,5
+Gulf of Guinea,8_13,0.0,1
+Gulf of Guinea,8_14,0.0,6
+Gulf of Guinea,8_15,0.0,4
+Gulf of Guinea,8_16,0.0,8
+Gulf of Guinea,8_17,0.0,2
+Gulf of Guinea,8_19,0.3333333333333333,3
+Gulf of Guinea,9_11,0.0,2
+Gulf of Guinea,9_12,0.0,1
+Gulf of Guinea,9_13,0.5,2
+Gulf of Guinea,9_14,0.0,10
+Gulf of Guinea,9_15,0.07142857142857142,42
+Gulf of Guinea,9_16,0.04918032786885246,61
+Gulf of Guinea,9_17,0.0,19
+Gulf of Guinea,9_18,0.5,4
+Gulf of Guinea,9_19,0.625,8
+Gulf of Guinea,9_4,0.0,1
+Gulf of Guinea,9_6,0.0,1
+Gulf of Guinea,9_8,0.25,4
+Gulf of Guinea,9_9,0.0,1
+Malacca-Singapore,10_32,0.3333333333333333,6
+Malacca-Singapore,10_33,0.13513513513513514,37
+Malacca-Singapore,10_34,0.1836734693877551,98
+Malacca-Singapore,10_35,0.36666666666666664,30
+Malacca-Singapore,10_36,0.30612244897959184,49
+Malacca-Singapore,10_39,0.0,4
+Malacca-Singapore,11_32,1.0,1
+Malacca-Singapore,11_33,0.5,4
+Malacca-Singapore,11_35,1.0,1
+Malacca-Singapore,11_36,0.24444444444444444,45
+Malacca-Singapore,11_37,0.20408163265306123,49
+Malacca-Singapore,11_38,0.9166666666666666,48
+Malacca-Singapore,11_39,0.2222222222222222,9
+Malacca-Singapore,11_41,0.0,1
+Malacca-Singapore,12_25,0.9830508474576272,59
+Malacca-Singapore,12_26,1.0,1
+Malacca-Singapore,12_31,0.0,1
+Malacca-Singapore,12_33,1.0,2
+Malacca-Singapore,12_37,0.8,5
+Malacca-Singapore,12_38,0.3333333333333333,6
+Malacca-Singapore,12_39,0.8,5
+Malacca-Singapore,12_40,0.0,3
+Malacca-Singapore,12_41,0.0,2
+Malacca-Singapore,12_43,0.0,2
+Malacca-Singapore,13_25,1.0,3
+Malacca-Singapore,13_35,1.0,1
+Malacca-Singapore,13_37,0.0,2
+Malacca-Singapore,13_38,0.0,2
+Malacca-Singapore,14_27,0.0,1
+Malacca-Singapore,14_37,0.0,1
+Malacca-Singapore,14_38,0.0,3
+Malacca-Singapore,14_39,0.0,5
+Malacca-Singapore,15_26,0.0,1
+Malacca-Singapore,15_37,0.0,2
+Malacca-Singapore,15_39,0.0,1
+Malacca-Singapore,16_41,0.0,1
+Malacca-Singapore,17_20,0.0,1
+Malacca-Singapore,17_23,0.0,1
+Malacca-Singapore,17_40,0.0,2
+Malacca-Singapore,17_41,0.0,6
+Malacca-Singapore,17_42,0.0,1
+Malacca-Singapore,18_22,0.0,1
+Malacca-Singapore,18_25,0.0,1
+Malacca-Singapore,18_39,0.0,1
+Malacca-Singapore,18_40,0.0,2
+Malacca-Singapore,18_41,0.0,12
+Malacca-Singapore,19_17,1.0,2
+Malacca-Singapore,19_40,0.0,1
+Malacca-Singapore,19_41,0.0,4
+Malacca-Singapore,19_43,0.0,1
+Malacca-Singapore,1_37,0.0,1
+Malacca-Singapore,20_14,1.0,1
+Malacca-Singapore,21_14,1.0,32
+Malacca-Singapore,21_15,1.0,33
+Malacca-Singapore,21_20,0.5,2
+Malacca-Singapore,21_43,0.0,1
+Malacca-Singapore,22_18,0.0,1
+Malacca-Singapore,23_19,0.0,1
+Malacca-Singapore,25_14,0.0,1
+Malacca-Singapore,25_16,0.0,1
+Malacca-Singapore,27_20,0.0,1
+Malacca-Singapore,2_36,1.0,1
+Malacca-Singapore,2_37,0.0,1
+Malacca-Singapore,30_15,0.0,1
+Malacca-Singapore,31_19,0.0,1
+Malacca-Singapore,34_11,0.0,1
+Malacca-Singapore,34_12,0.0,1
+Malacca-Singapore,34_13,0.0,1
+Malacca-Singapore,3_37,0.0,1
+Malacca-Singapore,8_35,0.0,1
+Malacca-Singapore,8_36,1.0,4
+Malacca-Singapore,8_39,0.0,1
+Malacca-Singapore,9_34,0.0,1
+Malacca-Singapore,9_36,0.5,2
+Malacca-Singapore,9_40,0.0,1

@@ -1,0 +1,13 @@
+policy,reward,attacks_prevented,interdictions
+P0 Oracle,interdiction,521.1,314.1
+P0 Oracle,attack_reduction,582.6,301.0
+P4 TS,interdiction,434.1,255.0
+P4 TS,attack_reduction,326.3,167.2
+P4 TS + random slot,interdiction,342.4,197.5
+P4 TS + random slot,attack_reduction,335.9,171.6
+P8 GLM-UCB,interdiction,536.6,298.1
+P8 GLM-UCB,attack_reduction,508.7,243.1
+P8z GLM-UCB zone FE,interdiction,538.3,292.5
+P8z GLM-UCB zone FE,attack_reduction,514.8,264.9
+P8z GLM-UCB zone FE + random,interdiction,498.2,283.7
+P8z GLM-UCB zone FE + random,attack_reduction,475.5,246.2

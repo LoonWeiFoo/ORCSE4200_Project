@@ -1,0 +1,4 @@
+region,"lag coef, pooled (Phase 2)","lag coef, within zone",within 95% CI,"alpha, pooled (Phase 2)","alpha, within zone",season multipliers (Jan-Dec),regime multipliers
+Malacca-Singapore,1.45,1.197,0.96 to 1.44,2.07,1.7,"[0.87, 0.87, 0.87, 1.21, 1.21, 0.93, 0.93, 0.93, 0.93, 1.21, 1.21, 0.87]",[1.0]
+Gulf of Guinea,1.473,1.059,0.80 to 1.32,2.72,1.98,"[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]",[1.0]
+Aden-Somali,0.716,0.191,-0.13 to 0.51,3.16,1.93,"[1.12, 1.12, 1.12, 1.12, 1.12, 0.75, 0.75, 0.75, 0.75, 1.12, 1.12, 1.12]","[5.11, 3.09, 0.35, 0.09]"

@@ -1,0 +1,33 @@
+region,part,term,ratio,lo,hi,p
+Malacca-Singapore,any attack (odds ratio),Intercept,0.278,0.203,0.379,0.0
+Malacca-Singapore,any attack (odds ratio),C(season)[T.NE monsoon],0.623,0.464,0.838,0.002
+Malacca-Singapore,any attack (odds ratio),C(season)[T.SW monsoon],0.664,0.496,0.888,0.006
+Malacca-Singapore,any attack (odds ratio),log_lag,5.099,3.837,6.776,0.0
+Malacca-Singapore,any attack (odds ratio),dist10,0.656,0.589,0.731,0.0
+Malacca-Singapore,any attack (odds ratio),anchored_share,1.054,0.746,1.489,0.766
+Malacca-Singapore,how many if any (rate ratio),Intercept,0.509,0.27,0.961,0.037
+Malacca-Singapore,how many if any (rate ratio),C(season)[T.NE monsoon],1.126,0.735,1.723,0.586
+Malacca-Singapore,how many if any (rate ratio),C(season)[T.SW monsoon],1.108,0.729,1.683,0.632
+Malacca-Singapore,how many if any (rate ratio),log_lag,2.249,1.677,3.016,0.0
+Malacca-Singapore,how many if any (rate ratio),dist10,0.908,0.749,1.102,0.329
+Malacca-Singapore,how many if any (rate ratio),anchored_share,0.736,0.452,1.201,0.22
+Gulf of Guinea,any attack (odds ratio),Intercept,0.147,0.125,0.173,0.0
+Gulf of Guinea,any attack (odds ratio),log_lag,4.711,3.591,6.18,0.0
+Gulf of Guinea,any attack (odds ratio),dist10,0.944,0.929,0.96,0.0
+Gulf of Guinea,how many if any (rate ratio),Intercept,0.084,0.002,3.847,0.204
+Gulf of Guinea,how many if any (rate ratio),log_lag,2.453,1.573,3.825,0.0
+Gulf of Guinea,how many if any (rate ratio),dist10,0.994,0.958,1.032,0.769
+Aden-Somali,any attack (odds ratio),Intercept,0.452,0.341,0.599,0.0
+Aden-Somali,any attack (odds ratio),C(season)[T.SW monsoon],0.715,0.524,0.975,0.034
+Aden-Somali,any attack (odds ratio),C(regime)[T.1],0.597,0.424,0.84,0.003
+Aden-Somali,any attack (odds ratio),C(regime)[T.2],0.089,0.063,0.125,0.0
+Aden-Somali,any attack (odds ratio),C(regime)[T.3],0.024,0.013,0.047,0.0
+Aden-Somali,any attack (odds ratio),log_lag,2.283,1.635,3.189,0.0
+Aden-Somali,any attack (odds ratio),dist10,0.985,0.979,0.991,0.0
+Aden-Somali,how many if any (rate ratio),Intercept,0.252,0.024,2.654,0.251
+Aden-Somali,how many if any (rate ratio),C(season)[T.SW monsoon],1.246,0.686,2.262,0.47
+Aden-Somali,how many if any (rate ratio),C(regime)[T.1],1.031,0.586,1.814,0.916
+Aden-Somali,how many if any (rate ratio),C(regime)[T.2],0.342,0.162,0.722,0.005
+Aden-Somali,how many if any (rate ratio),C(regime)[T.3],0.133,0.015,1.196,0.072
+Aden-Somali,how many if any (rate ratio),log_lag,1.473,0.95,2.284,0.084
+Aden-Somali,how many if any (rate ratio),dist10,0.997,0.986,1.009,0.649

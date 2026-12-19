@@ -1,0 +1,12 @@
+{
+  "kind": "nb2",
+  "rhs": "log_lag + dist10",
+  "levels": {},
+  "change_points": [],
+  "count_params": {
+    "Intercept": -1.778157802134798,
+    "log_lag": 1.4732819483544142,
+    "dist10": -0.05465416895522631
+  },
+  "alpha": 2.723119597680147
+}

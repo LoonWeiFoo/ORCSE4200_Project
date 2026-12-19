@@ -1,0 +1,12 @@
+,Malacca-Singapore,Gulf of Guinea,Aden-Somali,Total
+"Events in region, 2010-24 (all types)",827,819,869,2515
+  of which coordinates corrected,3,4,1,8
+Exact duplicates removed,0,-3,0,-3
+Near-duplicates removed,-17,-19,-23,-59
+Unique events,810,797,846,2453
+  flagged on land (kept),50,110,14,174
+  flagged inland >5 km (kept),4,50,2,56
+Military / state attack removed,0,-3,-106,-109
+Suspicious approach removed,-12,-79,-138,-229
+Other removed,-1,-6,0,-7
+Attacks used in the model,797,709,602,2108

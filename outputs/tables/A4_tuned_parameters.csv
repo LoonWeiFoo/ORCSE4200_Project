@@ -1,0 +1,32 @@
+policy,setting,mean_prevented,se,chosen
+P2,"{""eps"": 0.05}",387.86,13.55,True
+P2,"{""eps"": 0.1}",382.64,13.3,False
+P2,"{""eps"": 0.2}",377.14,13.41,False
+P3,"{""c"": 0.5}",394.96,13.47,False
+P3,"{""c"": 1.0}",397.44,13.49,False
+P3,"{""c"": 2.0}",400.56,13.58,True
+P4,"{""strength"": 0.5}",387.86,13.73,True
+P4,"{""strength"": 1.0}",384.92,14.21,False
+P4,"{""strength"": 2.0}",386.82,13.7,False
+P5,"{""gamma"": 0.7}",430.3,14.56,False
+P5,"{""gamma"": 0.8}",447.2,14.4,True
+P5,"{""gamma"": 0.9}",442.32,13.98,False
+P5,"{""gamma"": 0.95}",424.78,13.69,False
+P6,"{""window_months"": 2, ""c"": 0.5}",480.88,14.88,False
+P6,"{""window_months"": 2, ""c"": 1.0}",480.86,14.84,False
+P6,"{""window_months"": 2, ""c"": 2.0}",481.9,14.83,True
+P6,"{""window_months"": 3, ""c"": 0.5}",467.96,15.02,False
+P6,"{""window_months"": 3, ""c"": 1.0}",469.8,15.13,False
+P6,"{""window_months"": 3, ""c"": 2.0}",468.38,15.29,False
+P6,"{""window_months"": 6, ""c"": 0.5}",452.62,14.15,False
+P6,"{""window_months"": 6, ""c"": 1.0}",454.26,14.19,False
+P6,"{""window_months"": 6, ""c"": 2.0}",454.68,14.36,False
+P6,"{""window_months"": 12, ""c"": 0.5}",441.98,13.37,False
+P6,"{""window_months"": 12, ""c"": 1.0}",444.36,13.29,False
+P6,"{""window_months"": 12, ""c"": 2.0}",445.74,13.31,False
+P7,"{""level"": 0.99}",365.82,10.69,True
+P7,"{""level"": 0.995}",363.7,12.39,False
+P7,"{""level"": 0.999}",363.56,11.25,False
+P8,"{""c"": 0.5}",484.64,14.47,False
+P8,"{""c"": 1.0}",485.48,14.53,False
+P8,"{""c"": 2.0}",486.3,14.6,True

@@ -1,0 +1,29 @@
+{
+  "kind": "hurdle",
+  "rhs": "C(season) + log_lag + dist10 + anchored_share",
+  "levels": {
+    "season": [
+      "Inter-monsoon",
+      "NE monsoon",
+      "SW monsoon"
+    ]
+  },
+  "change_points": [],
+  "zero_params": {
+    "Intercept": -1.2817279215456885,
+    "C(season)[T.NE monsoon]": -0.4724539933499297,
+    "C(season)[T.SW monsoon]": -0.4096939514779141,
+    "log_lag": 1.6290719025339402,
+    "dist10": -0.42162795107277523,
+    "anchored_share": 0.052352183078394066
+  },
+  "count_params": {
+    "Intercept": -0.6753615905837067,
+    "C(season)[T.NE monsoon]": 0.11834684015828355,
+    "C(season)[T.SW monsoon]": 0.10214716117186536,
+    "log_lag": 0.8104444476726851,
+    "dist10": -0.09597595608722874,
+    "anchored_share": -0.3059575405901323
+  },
+  "alpha": 0.7000189283349452
+}

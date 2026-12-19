@@ -1,0 +1,125 @@
+# Patrol Bandit (ORCSE4200) - single source of every setting.
+# Values marked "progress report" were fixed by the preliminary analysis.
+# Values marked "starting value" are first guesses to revisit after tuning or calibration.
+
+paths:                                   # relative to the project root
+  raw_shapefile: data/raw/Asam_data_download/All ASAM Events.shp
+  processed: data/processed
+  panels: data/processed/panels
+  llm_codes: data/processed/llm_codes.parquet
+  results: results
+  figures: outputs/figures
+  tables: outputs/tables
+
+regions:                                 # progress report: subregion codes AND bounding box
+  malacca:
+    name: Malacca-Singapore
+    subreg: ["71"]
+    box: {lat_min: -1.5, lat_max: 7.5, lon_min: 95, lon_max: 106}
+    grid_deg: 0.25
+    season: three_monsoon                # see seasons below
+  guinea:
+    name: Gulf of Guinea
+    subreg: ["57"]
+    box: {lat_min: -6, lat_max: 7, lon_min: -10, lon_max: 12}
+    grid_deg: 1.0
+    season: none
+  aden:
+    name: Aden-Somali
+    subreg: ["61", "62", "63"]
+    box: {lat_min: -5, lat_max: 18, lon_min: 40, lon_max: 65}
+    grid_deg: 2.0
+    season: jun_sep
+
+seasons:
+  three_monsoon:                         # months; everything else = inter-monsoon (reference)
+    ne_monsoon: [12, 1, 2, 3]
+    sw_monsoon: [6, 7, 8, 9]
+  jun_sep:
+    jun_sep: [6, 7, 8, 9]
+  none: {}
+
+cleaning:
+  attack_categories: ["piracy/robbery", "kidnap/hijack"]
+  near_duplicate:                        # Phase 1.1 - stricter rule
+    same_date: true
+    max_km: 10
+    same_victim_type: true               # or victim type missing
+  keep_points_on_land: true
+
+panel:
+  period: month
+  min_attacks_for_zone: 5
+  zones_from_years: [2010, 2021]         # training years only: 18 / 28 / 31 zones
+  train_years: [2010, 2021]
+  test_years: [2022, 2023]
+  exclude_years_from_modelling: [2024]   # partial year, descriptive only
+  lag_cap: 5                             # cap on lagged count used in the simulator
+
+models:
+  candidates: [poisson, negbin, zinb, hurdle, negbin_level]
+  rolling_origin_test_years: [2015, 2023]
+  mixture_classes: [1, 2, 3]
+  prior_strength_months: 6               # starting value
+
+simulator:
+  horizon_months: 120
+  warm_start_months: 12
+  n_reps_main: 300
+  n_reps_sweep: 100
+  reporting_rate:                        # rho
+    base: 0.5
+    sweep: [0.3, 0.5, 0.8]
+    misspecified: {true_rho: 0.3, assumed_rho: 0.5}
+  interdiction:                          # q
+    mode: uniform                        # uniform | koopman
+    uniform_q: 0.5
+    koopman_median_q: 0.5                # sets kappa so the median zone has this q
+  deterrence:
+    delta_bar: [0.0, 0.2, 0.4]
+    heterogeneity: anchored_share        # anchored_share | inverse_sea_area
+    displacement_psi: [0.0, 0.5]
+  drift_calibration:                     # starting grid; refine around the best cell
+    phi: 0.95
+    sigma: [0.05, 0.10, 0.20, 0.30, 0.40]
+    p_jump: [0.0, 0.005, 0.01, 0.02, 0.04]
+    reps_per_cell: 50
+    targets: [hotspot_score, concentration, spearman, empty_share, annual_cv]
+  calibrated: # frozen by 03_simulator (Phase 3)
+    malacca: { phi: 0.95, sigma: 0.1, p_jump: 0.005, beta_lag_within: 1.197, alpha_within: 1.699, deterrence_weights: anchored_share }
+    guinea: { phi: 0.95, sigma: 0.2, p_jump: 0.02, beta_lag_within: 1.059, alpha_within: 1.981, deterrence_weights: anchored_share }
+    aden: { phi: 0.95, sigma: 0.1, p_jump: 0.02, beta_lag_within: 0.191, alpha_within: 1.931, deterrence_weights: inverse_sea_area }
+
+fleet:
+  K_main: 3
+  K_sweep: [2, 3, 5]
+  vessel_equivalence_extra: [0, 1, 2, 3, 4]   # hotspot rule run at K + these
+
+policies:                                # tuning grids (Phase 4.4); freeze winners in A4
+  eps_greedy: {eps: [0.05, 0.10, 0.20]}
+  cucb: {c: [0.5, 1.0, 2.0]}
+  thompson: { strength: [ 0.5, 1.0, 2.0 ] }
+  discounted_ts: { gamma: [ 0.70, 0.80, 0.90, 0.95 ] }
+  sliding_window_ucb: { window_months: [ 2, 3, 6, 12 ], c: [ 0.5, 1.0, 2.0 ] }
+  changepoint_ts: {predictive_interval: 0.99, window_months: 3, levels: [0.99, 0.995, 0.999]}
+  glm_ucb: {c: [0.5, 1.0, 2.0]}
+
+
+rewards: [interdiction, attack_reduction]     # add harm_reduction if the LLM step is done
+
+seeds:
+  tuning: [0, 49] #Runs loops over seeds 0-49
+  evaluation_start: 1000 #Evaluation = Reported - use 1000 onwards to do
+
+llm:                                     # OpenAI narrative coding (Phase 1.2)
+  model: "gpt-4.1-2025-04-14"                       # record the exact model name used
+  temperature: 0
+  n_validation_records: 150
+  min_kappa: 0.6
+  severity_weights:                      # assumption - vary in sensitivity
+    theft_or_robbery: 1
+    armed_robbery: 2
+    failed_boarding: 1
+    hijacking: 5
+    kidnapping: 5
+    other: 1

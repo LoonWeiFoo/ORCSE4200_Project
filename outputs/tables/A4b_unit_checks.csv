@@ -1,0 +1,4 @@
+check,result,detail
+1. oracle ahead of every policy on average,True,smallest gap 66.9 (P8)
+"2. TS regret flattens (no drift, rho = 1)",True,"mean regret per month: first half 0.255, second half 0.232"
+3. rolling hotspot close to oracle (no drift),False,rolling hotspot / oracle = 0.76

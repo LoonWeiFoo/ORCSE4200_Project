@@ -1,0 +1,4 @@
+region,years used,concentration (top-K share),hotspot share (last year's top-K),hotspot score,drift gap (1 - score),top-K overlap,"Spearman, year to year",no-drift score,no-drift 5th pct,no-drift 95th pct,excess drift
+Aden-Somali,3.0,0.29,0.26,0.9,0.1,0.56,0.12,0.88,0.78,0.96,-0.020000000000000018
+Gulf of Guinea,13.0,0.45,0.25,0.54,0.46,0.41,0.08,0.71,0.62,0.8,0.16999999999999993
+Malacca-Singapore,13.0,0.58,0.35,0.59,0.41,0.44,0.25,0.81,0.74,0.86,0.22000000000000008

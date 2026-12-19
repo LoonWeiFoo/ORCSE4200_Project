@@ -1,0 +1,271 @@
+year,model,ll_per_obs,region
+2015,M1 Poisson,-0.6597336322256321,Malacca-Singapore
+2015,M2 NB2,-0.606984480389354,Malacca-Singapore
+2015,M3 ZINB,-0.6069811980059833,Malacca-Singapore
+2015,M4 Hurdle NB,-0.6032697466516611,Malacca-Singapore
+2015,M5 NB2+regime,-0.6109607713449401,Malacca-Singapore
+2015,M5 NB2+trend,-0.6214658811017124,Malacca-Singapore
+2015,Naive: last 12 months,-0.7801277274964228,Malacca-Singapore
+2015,Naive: all history,-0.7058001946635288,Malacca-Singapore
+2016,M1 Poisson,-0.33151214500647747,Malacca-Singapore
+2016,M2 NB2,-0.32469236657111566,Malacca-Singapore
+2016,M3 ZINB,-0.32468808491821805,Malacca-Singapore
+2016,M4 Hurdle NB,-0.3168592540338916,Malacca-Singapore
+2016,M5 NB2+regime,-0.3412833061572084,Malacca-Singapore
+2016,M5 NB2+trend,-0.3537930551593981,Malacca-Singapore
+2016,Naive: last 12 months,-0.49780012146356584,Malacca-Singapore
+2016,Naive: all history,-0.40743805243702175,Malacca-Singapore
+2017,M1 Poisson,-0.4009363276816418,Malacca-Singapore
+2017,M2 NB2,-0.3735348922550258,Malacca-Singapore
+2017,M3 ZINB,-0.3735334532986431,Malacca-Singapore
+2017,M4 Hurdle NB,-0.38140444006713714,Malacca-Singapore
+2017,M5 NB2+regime,-0.36475965986535536,Malacca-Singapore
+2017,M5 NB2+trend,-0.3708346686212411,Malacca-Singapore
+2017,Naive: last 12 months,-0.3901948762472079,Malacca-Singapore
+2017,Naive: all history,-0.40877128428763815,Malacca-Singapore
+2018,M1 Poisson,-0.201252404616174,Malacca-Singapore
+2018,M2 NB2,-0.18260526980289649,Malacca-Singapore
+2018,M3 ZINB,-0.18259886823148258,Malacca-Singapore
+2018,M4 Hurdle NB,-0.1764816527013027,Malacca-Singapore
+2018,M5 NB2+regime,-0.13525717932343626,Malacca-Singapore
+2018,M5 NB2+trend,-0.1619924644322685,Malacca-Singapore
+2018,Naive: last 12 months,-0.1715761508966308,Malacca-Singapore
+2018,Naive: all history,-0.27255027312520963,Malacca-Singapore
+2019,M1 Poisson,-0.355270592446971,Malacca-Singapore
+2019,M2 NB2,-0.33281513812733726,Malacca-Singapore
+2019,M3 ZINB,-0.3328205245699688,Malacca-Singapore
+2019,M4 Hurdle NB,-0.32183862590451956,Malacca-Singapore
+2019,M5 NB2+regime,-0.43737897573101414,Malacca-Singapore
+2019,M5 NB2+trend,-0.32695771393153106,Malacca-Singapore
+2019,Naive: last 12 months,-0.6182227289603529,Malacca-Singapore
+2019,Naive: all history,-0.4212675124616574,Malacca-Singapore
+2020,M1 Poisson,-0.5177270958362173,Malacca-Singapore
+2020,M2 NB2,-0.48350689021909793,Malacca-Singapore
+2020,M3 ZINB,-0.4835109672575993,Malacca-Singapore
+2020,M4 Hurdle NB,-0.4886601035546066,Malacca-Singapore
+2020,M5 NB2+regime,-0.5030296320924624,Malacca-Singapore
+2020,M5 NB2+trend,-0.5002921761433398,Malacca-Singapore
+2020,Naive: last 12 months,-0.6244766464672021,Malacca-Singapore
+2020,Naive: all history,-0.5728908594585883,Malacca-Singapore
+2021,M1 Poisson,-0.5960424628831935,Malacca-Singapore
+2021,M2 NB2,-0.5274831910512298,Malacca-Singapore
+2021,M3 ZINB,-0.5274929980871264,Malacca-Singapore
+2021,M4 Hurdle NB,-0.5226023112543516,Malacca-Singapore
+2021,M5 NB2+regime,-0.5283792161836648,Malacca-Singapore
+2021,M5 NB2+trend,-0.5507086176525581,Malacca-Singapore
+2021,Naive: last 12 months,-0.5415012420165252,Malacca-Singapore
+2021,Naive: all history,-0.6815010639489777,Malacca-Singapore
+2022,M1 Poisson,-0.6427937302718624,Malacca-Singapore
+2022,M2 NB2,-0.555803260986015,Malacca-Singapore
+2022,M3 ZINB,-0.5558060683726972,Malacca-Singapore
+2022,M4 Hurdle NB,-0.5496439818165318,Malacca-Singapore
+2022,M5 NB2+regime,-0.5540347390637864,Malacca-Singapore
+2022,M5 NB2+trend,-0.5677060869205574,Malacca-Singapore
+2022,Naive: last 12 months,-0.6407768795059342,Malacca-Singapore
+2022,Naive: all history,-0.6115494507998583,Malacca-Singapore
+2023,M1 Poisson,-0.6960427589267626,Malacca-Singapore
+2023,M2 NB2,-0.6281648021648937,Malacca-Singapore
+2023,M3 ZINB,-0.6281762167743354,Malacca-Singapore
+2023,M4 Hurdle NB,-0.6287127076656063,Malacca-Singapore
+2023,M5 NB2+regime,-0.6234511610244662,Malacca-Singapore
+2023,M5 NB2+trend,-0.6386168175334156,Malacca-Singapore
+2023,Naive: last 12 months,-0.6843825979751741,Malacca-Singapore
+2023,Naive: all history,-0.6831857437411339,Malacca-Singapore
+2015,M1 Poisson [dist],-0.26924654329634745,Gulf of Guinea
+2015,M2 NB2 [dist],-0.27456368385327334,Gulf of Guinea
+2015,M3 ZINB [dist],-0.27456583032242293,Gulf of Guinea
+2015,M4 Hurdle NB [dist],-0.2732864194843078,Gulf of Guinea
+2015,M5 NB2+regime [dist],-0.28160584920381787,Gulf of Guinea
+2015,M5 NB2+trend [dist],-0.30201807268547853,Gulf of Guinea
+2015,Naive: last 12 months,-0.29515889477996754,Gulf of Guinea
+2015,Naive: all history,-0.28207131192313833,Gulf of Guinea
+2016,M1 Poisson [dist],-0.6125213095997175,Gulf of Guinea
+2016,M2 NB2 [dist],-0.5543771708610182,Gulf of Guinea
+2016,M3 ZINB [dist],-0.5543784936079446,Gulf of Guinea
+2016,M4 Hurdle NB [dist],-0.5412169082828391,Gulf of Guinea
+2016,M5 NB2+regime [dist],-0.579485102040616,Gulf of Guinea
+2016,M5 NB2+trend [dist],-0.5487095734486974,Gulf of Guinea
+2016,Naive: last 12 months,-0.6365267119809598,Gulf of Guinea
+2016,Naive: all history,-0.5839542054462092,Gulf of Guinea
+2017,M1 Poisson [dist],-0.5040188908251801,Gulf of Guinea
+2017,M2 NB2 [dist],-0.43806827169969836,Gulf of Guinea
+2017,M3 ZINB [dist],-0.4380612887612974,Gulf of Guinea
+2017,M4 Hurdle NB [dist],-0.42251408881323643,Gulf of Guinea
+2017,M5 NB2+regime [dist],-0.4378333856598596,Gulf of Guinea
+2017,M5 NB2+trend [dist],-0.437320281454099,Gulf of Guinea
+2017,Naive: last 12 months,-0.5081212608522853,Gulf of Guinea
+2017,Naive: all history,-0.4954972387840356,Gulf of Guinea
+2018,M1 Poisson [dist],-0.3858774863759867,Gulf of Guinea
+2018,M2 NB2 [dist],-0.3368718803552141,Gulf of Guinea
+2018,M3 ZINB [dist],-0.3368701770181336,Gulf of Guinea
+2018,M4 Hurdle NB [dist],-0.33706976630029556,Gulf of Guinea
+2018,M5 NB2+regime [dist],-0.34053678984082536,Gulf of Guinea
+2018,M5 NB2+trend [dist],-0.34812355139362366,Gulf of Guinea
+2018,Naive: last 12 months,-0.4310875919490153,Gulf of Guinea
+2018,Naive: all history,-0.43439660599127244,Gulf of Guinea
+2019,M1 Poisson [dist],-0.37499314762555513,Gulf of Guinea
+2019,M2 NB2 [dist],-0.37035978673839265,Gulf of Guinea
+2019,M3 ZINB [dist],-0.37035733533346404,Gulf of Guinea
+2019,M4 Hurdle NB [dist],-0.3660795061866198,Gulf of Guinea
+2019,M5 NB2+regime [dist],-0.3711006843663546,Gulf of Guinea
+2019,M5 NB2+trend [dist],-0.3721452251386291,Gulf of Guinea
+2019,Naive: last 12 months,-0.38026258297100496,Gulf of Guinea
+2019,Naive: all history,-0.3790758208771401,Gulf of Guinea
+2020,M1 Poisson [dist],-0.5514203801935635,Gulf of Guinea
+2020,M2 NB2 [dist],-0.5610531951580328,Gulf of Guinea
+2020,M3 ZINB [dist],-0.5610544224276856,Gulf of Guinea
+2020,M4 Hurdle NB [dist],-0.578418810581517,Gulf of Guinea
+2020,M5 NB2+regime [dist],-0.5805520960330751,Gulf of Guinea
+2020,M5 NB2+trend [dist],-0.5578939592010447,Gulf of Guinea
+2020,Naive: last 12 months,-0.7057625187917564,Gulf of Guinea
+2020,Naive: all history,-0.5970276450384182,Gulf of Guinea
+2021,M1 Poisson [dist],-0.3025178210387255,Gulf of Guinea
+2021,M2 NB2 [dist],-0.3052434224504641,Gulf of Guinea
+2021,M3 ZINB [dist],-0.3052419263153951,Gulf of Guinea
+2021,M4 Hurdle NB [dist],-0.3017595137964954,Gulf of Guinea
+2021,M5 NB2+regime [dist],-0.30772071158696934,Gulf of Guinea
+2021,M5 NB2+trend [dist],-0.31300245437216667,Gulf of Guinea
+2021,Naive: last 12 months,-0.3220083593012549,Gulf of Guinea
+2021,Naive: all history,-0.32102659620778795,Gulf of Guinea
+2022,M1 Poisson [dist],-0.2394431122928569,Gulf of Guinea
+2022,M2 NB2 [dist],-0.22417460182307475,Gulf of Guinea
+2022,M3 ZINB [dist],-0.22417162247397573,Gulf of Guinea
+2022,M4 Hurdle NB [dist],-0.220788075156348,Gulf of Guinea
+2022,M5 NB2+regime [dist],-0.21857940756139949,Gulf of Guinea
+2022,M5 NB2+trend [dist],-0.22699169059105176,Gulf of Guinea
+2022,Naive: last 12 months,-0.25478830277965364,Gulf of Guinea
+2022,Naive: all history,-0.25548078182664824,Gulf of Guinea
+2023,M1 Poisson [dist],-0.22432063699658594,Gulf of Guinea
+2023,M2 NB2 [dist],-0.21831450250570228,Gulf of Guinea
+2023,M3 ZINB [dist],-0.2183143667127883,Gulf of Guinea
+2023,M4 Hurdle NB [dist],-0.21639539446747355,Gulf of Guinea
+2023,M5 NB2+regime [dist],-0.20225892168341927,Gulf of Guinea
+2023,M5 NB2+trend [dist],-0.2147840098308623,Gulf of Guinea
+2023,Naive: last 12 months,-0.16015323563670947,Gulf of Guinea
+2023,Naive: all history,-0.23243084699574157,Gulf of Guinea
+2015,M1 Poisson [anch],-0.2811978316831633,Gulf of Guinea
+2015,M2 NB2 [anch],-0.2873581279350247,Gulf of Guinea
+2015,M3 ZINB [anch],-0.2873540209803168,Gulf of Guinea
+2015,M4 Hurdle NB [anch],-0.28486209680882185,Gulf of Guinea
+2015,M5 NB2+regime [anch],-0.29378104075617195,Gulf of Guinea
+2015,M5 NB2+trend [anch],-0.31676093680691836,Gulf of Guinea
+2016,M1 Poisson [anch],-0.5908990446578466,Gulf of Guinea
+2016,M2 NB2 [anch],-0.5343868465377555,Gulf of Guinea
+2016,M3 ZINB [anch],-0.5343557495511161,Gulf of Guinea
+2016,M4 Hurdle NB [anch],-0.5266053103129176,Gulf of Guinea
+2016,M5 NB2+regime [anch],-0.5523162099302521,Gulf of Guinea
+2016,M5 NB2+trend [anch],-0.5292950437224,Gulf of Guinea
+2017,M1 Poisson [anch],-0.5197738966941741,Gulf of Guinea
+2017,M2 NB2 [anch],-0.4491453182850417,Gulf of Guinea
+2017,M3 ZINB [anch],-0.4491293707951926,Gulf of Guinea
+2017,M4 Hurdle NB [anch],-0.4370982299557055,Gulf of Guinea
+2017,M5 NB2+regime [anch],-0.44910152098782213,Gulf of Guinea
+2017,M5 NB2+trend [anch],-0.44824167523628655,Gulf of Guinea
+2018,M1 Poisson [anch],-0.39283019698377475,Gulf of Guinea
+2018,M2 NB2 [anch],-0.34438277218806773,Gulf of Guinea
+2018,M3 ZINB [anch],-0.3443809719944305,Gulf of Guinea
+2018,M4 Hurdle NB [anch],-0.3394839849726055,Gulf of Guinea
+2018,M5 NB2+regime [anch],-0.34781724990677115,Gulf of Guinea
+2018,M5 NB2+trend [anch],-0.354766056490213,Gulf of Guinea
+2019,M1 Poisson [anch],-0.37563531258345834,Gulf of Guinea
+2019,M2 NB2 [anch],-0.371084174625629,Gulf of Guinea
+2019,M3 ZINB [anch],-0.3710890288730236,Gulf of Guinea
+2019,M4 Hurdle NB [anch],-0.3668924787058199,Gulf of Guinea
+2019,M5 NB2+regime [anch],-0.37167354495501026,Gulf of Guinea
+2019,M5 NB2+trend [anch],-0.37261541420147287,Gulf of Guinea
+2020,M1 Poisson [anch],-0.5351844896426742,Gulf of Guinea
+2020,M2 NB2 [anch],-0.5453216741047948,Gulf of Guinea
+2020,M3 ZINB [anch],-0.5453128853727821,Gulf of Guinea
+2020,M4 Hurdle NB [anch],-0.5568923777742845,Gulf of Guinea
+2020,M5 NB2+regime [anch],-0.5621976017076703,Gulf of Guinea
+2020,M5 NB2+trend [anch],-0.5432244619986006,Gulf of Guinea
+2021,M1 Poisson [anch],-0.29655047574380733,Gulf of Guinea
+2021,M2 NB2 [anch],-0.2982226859718731,Gulf of Guinea
+2021,M3 ZINB [anch],-0.2982189343009986,Gulf of Guinea
+2021,M4 Hurdle NB [anch],-0.30256823505711744,Gulf of Guinea
+2021,M5 NB2+regime [anch],-0.30044032173180457,Gulf of Guinea
+2021,M5 NB2+trend [anch],-0.3045732319166693,Gulf of Guinea
+2022,M1 Poisson [anch],-0.249294262897511,Gulf of Guinea
+2022,M2 NB2 [anch],-0.23212201010641403,Gulf of Guinea
+2022,M3 ZINB [anch],-0.23212319512793494,Gulf of Guinea
+2022,M4 Hurdle NB [anch],-0.229819263245358,Gulf of Guinea
+2022,M5 NB2+regime [anch],-0.22634002256571142,Gulf of Guinea
+2022,M5 NB2+trend [anch],-0.23353908230488235,Gulf of Guinea
+2023,M1 Poisson [anch],-0.23221316479199064,Gulf of Guinea
+2023,M2 NB2 [anch],-0.22552502205446592,Gulf of Guinea
+2023,M3 ZINB [anch],-0.22552958272256274,Gulf of Guinea
+2023,M4 Hurdle NB [anch],-0.22387450075999035,Gulf of Guinea
+2023,M5 NB2+regime [anch],-0.21045114495686998,Gulf of Guinea
+2023,M5 NB2+trend [anch],-0.22141547642399184,Gulf of Guinea
+2015,M1 Poisson,-0.15869360703360857,Aden-Somali
+2015,M2 NB2,-0.12837153983701213,Aden-Somali
+2015,M3 ZINB,-0.1283783968913366,Aden-Somali
+2015,M4 Hurdle NB,-0.11888589144591463,Aden-Somali
+2015,M5 NB2+regime,-0.058490585164836996,Aden-Somali
+2015,M5 NB2+trend,-0.044861539473302674,Aden-Somali
+2015,Naive: last 12 months,-0.06549304803475803,Aden-Somali
+2015,Naive: all history,-0.21320507053277465,Aden-Somali
+2016,M1 Poisson,-0.1782197771645379,Aden-Somali
+2016,M2 NB2,-0.1373594732022333,Aden-Somali
+2016,M3 ZINB,-0.1373595870405778,Aden-Somali
+2016,M4 Hurdle NB,-0.13150490818095836,Aden-Somali
+2016,M5 NB2+regime,-0.10653488376096056,Aden-Somali
+2016,M5 NB2+trend,-0.11037912491287533,Aden-Somali
+2016,Naive: last 12 months,-0.12502471483875965,Aden-Somali
+2016,Naive: all history,-0.1879236339111091,Aden-Somali
+2017,M1 Poisson,-0.22351309748554532,Aden-Somali
+2017,M2 NB2,-0.20683378334589292,Aden-Somali
+2017,M3 ZINB,-0.20683341205553982,Aden-Somali
+2017,M4 Hurdle NB,-0.2042088933242686,Aden-Somali
+2017,M5 NB2+regime,-0.2055226688076518,Aden-Somali
+2017,M5 NB2+trend,-0.2611180975223666,Aden-Somali
+2017,Naive: last 12 months,-0.2008848215691244,Aden-Somali
+2017,Naive: all history,-0.24292346698518574,Aden-Somali
+2018,M1 Poisson,-0.12925289233262496,Aden-Somali
+2018,M2 NB2,-0.10670564116473383,Aden-Somali
+2018,M3 ZINB,-0.1067019942635333,Aden-Somali
+2018,M4 Hurdle NB,-0.10096747156734925,Aden-Somali
+2018,M5 NB2+regime,-0.06958028962970143,Aden-Somali
+2018,M5 NB2+trend,-0.0646289790490022,Aden-Somali
+2018,Naive: last 12 months,-0.07897098546341377,Aden-Somali
+2018,Naive: all history,-0.14435441915948405,Aden-Somali
+2019,M1 Poisson,-0.10569753324670081,Aden-Somali
+2019,M2 NB2,-0.0891760953292994,Aden-Somali
+2019,M3 ZINB,-0.08917480224991753,Aden-Somali
+2019,M4 Hurdle NB,-0.08302979898030614,Aden-Somali
+2019,M5 NB2+regime,-0.05227789333322467,Aden-Somali
+2019,M5 NB2+trend,-0.04335963048328592,Aden-Somali
+2019,Naive: last 12 months,-0.0495002521242531,Aden-Somali
+2019,Naive: all history,-0.12319702900767439,Aden-Somali
+2020,M1 Poisson,-0.12072928288672181,Aden-Somali
+2020,M2 NB2,-0.10370626714654169,Aden-Somali
+2020,M3 ZINB,-0.10370633315703848,Aden-Somali
+2020,M4 Hurdle NB,-0.09879910775927937,Aden-Somali
+2020,M5 NB2+regime,-0.07882606475616478,Aden-Somali
+2020,M5 NB2+trend,-0.08623277636556226,Aden-Somali
+2020,Naive: last 12 months,-0.07778697278810179,Aden-Somali
+2020,Naive: all history,-0.14245178055152985,Aden-Somali
+2021,M1 Poisson,-0.08024593865317407,Aden-Somali
+2021,M2 NB2,-0.06490788590592052,Aden-Somali
+2021,M3 ZINB,-0.06490772692235539,Aden-Somali
+2021,M4 Hurdle NB,-0.0592100623801023,Aden-Somali
+2021,M5 NB2+regime,-0.02104684617715568,Aden-Somali
+2021,M5 NB2+trend,,Aden-Somali
+2021,Naive: last 12 months,-0.035568611580778,Aden-Somali
+2021,Naive: all history,-0.10596511465865999,Aden-Somali
+2022,M1 Poisson,-0.07940142566308703,Aden-Somali
+2022,M2 NB2,-0.06692113333545102,Aden-Somali
+2022,M3 ZINB,-0.0669215126567747,Aden-Somali
+2022,M4 Hurdle NB,-0.06117544239582041,Aden-Somali
+2022,M5 NB2+regime,-0.030194305182167015,Aden-Somali
+2022,M5 NB2+trend,,Aden-Somali
+2022,Naive: last 12 months,-0.03548065750499034,Aden-Somali
+2022,Naive: all history,-0.09304286704648791,Aden-Somali
+2023,M1 Poisson,-0.12305781025656166,Aden-Somali
+2023,M2 NB2,-0.11989789840150473,Aden-Somali
+2023,M3 ZINB,-0.11989807298328818,Aden-Somali
+2023,M4 Hurdle NB,-0.11568682557341077,Aden-Somali
+2023,M5 NB2+regime,-0.12161110279097272,Aden-Somali
+2023,M5 NB2+trend,,Aden-Somali
+2023,Naive: last 12 months,-0.10437173276111289,Aden-Somali
+2023,Naive: all history,-0.1333014561453335,Aden-Somali

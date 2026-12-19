@@ -1,0 +1,4 @@
+region,zones,EB a,EB b,EB mean rate,mixture C (BIC),class rates,class weights
+Malacca-Singapore,18,1.32,6.4,0.207,3,"[0.047, 0.297, 0.685]","[0.44, 0.5, 0.06]"
+Gulf of Guinea,28,1.72,11.8,0.146,3,"[0.061, 0.198, 0.445]","[0.58, 0.31, 0.11]"
+Aden-Somali,33,1.92,21.5,0.089,3,"[0.05, 0.118, 0.364]","[0.75, 0.16, 0.09]"
