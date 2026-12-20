@@ -474,17 +474,21 @@ def recovery_check(params, sm, panel, reps=20, seed=0, first="2010-02", last="20
         d = d[d.groupby("zone")["y"].transform("sum") > 0]          # a zone with no attacks has no FE
         try:
             f = fit_sim_model(d, params.regime_starts, params.lag_cap, train_end=9999)
-            est.append({"beta_lag": f["beta_lag"], "alpha": f["alpha"]})
+            est.append({"beta_lag": f["beta_lag"], "alpha": f["alpha"],
+                        "converged": bool(f["result"].mle_retvals.get("converged", True))})
         except Exception:
             continue
     est = pd.DataFrame(est)
+    ok = est["converged"] & est["alpha"].between(0, 50) & (est["beta_lag"].abs() < 10)
+    good = est[ok]
     out = []
     for k, ci in [("beta_lag", sm["beta_lag_ci"]), ("alpha", sm["alpha_ci"])]:
         out.append({"parameter": k, "data_estimate": round(sm[k], 3),
                     "data_95ci": f"{ci[0]:.3f} to {ci[1]:.3f}",
-                    "sim_mean": round(est[k].mean(), 3), "sim_sd": round(est[k].std(), 3),
-                    "share_of_sims_in_ci": round(est[k].between(*ci).mean(), 2),
-                    "n_sims": len(est)})
+                    "sim_median": round(good[k].median(), 3),
+                    "sim_iqr": f"{good[k].quantile(0.25):.3f} to {good[k].quantile(0.75):.3f}",
+                    "share_of_sims_in_ci": round(good[k].between(*ci).mean(), 2),
+                    "n_sims": len(good), "n_failed": int((~ok).sum())})
     return pd.DataFrame(out)
 
 

@@ -6,17 +6,17 @@
     "c": 2.0
   },
   "P4": {
-    "strength": 0.5
+    "strength": 1.0
   },
   "P5": {
-    "gamma": 0.8
+    "gamma": 0.95
   },
   "P6": {
-    "window_months": 2,
-    "c": 2.0
+    "window_months": 3,
+    "c": 0.5
   },
   "P7": {
-    "level": 0.99
+    "level": 0.995
   },
   "P8": {
     "c": 2.0
